@@ -1,0 +1,27 @@
+﻿ ﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="maui5_2.MainPage">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+            <Label Text="Szczegóły Produktu" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   Margin="0,0,0,20" />
+
+            <Label Text="Nazwa:" FontSize="14" TextColor="Gray" />
+            <Label Text="{Binding NazwaProduktu}" FontSize="20" FontAttributes="Bold" />
+
+            <Label Text="Cena:" FontSize="14" TextColor="Gray" />
+            <Label Text="{Binding CenaProduktu, StringFormat='{0:F2} zł'}" FontSize="20" FontAttributes="Bold" />
+
+            <Label Text="Opis:" FontSize="14" TextColor="Gray" />
+            <Label Text="{Binding OpisProduktu}" FontSize="18" />
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
